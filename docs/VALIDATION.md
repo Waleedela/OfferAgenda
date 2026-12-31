@@ -1,5 +1,9 @@
-# Release candidate validation
+# Release validation
 
-Version 1.3.3: seven automated tests pass (six model tests and one HTTP asset test). The SVG logo was reviewed in light and dark contexts, and app icon rasterizations were inspected at 16, 32, 48 and 96 pixels.
-The server now serves every file required by the service worker, including both PNG icons.
-The full Chromium integration suite is provided and is configured in GitHub Actions. It has not yet been run successfully in the build environment because Chromium is unavailable. Desktop/mobile integration and offline reload should be verified before promoting the release candidate as stable.
+Version 1.3.3: seven automated tests pass (six model tests and one HTTP asset test). The SVG logo was reviewed in light and dark contexts, and the app icon was inspected at 16, 32, 48 and 96 pixels.
+
+The server serves every resource required by the offline service worker, including both PNG icons.
+
+GitHub Actions completed both the Node and Playwright/Chromium browser suites successfully on December 31, 2026. The browser checks covered adding, editing and deleting opportunities, persistence, CSV import/export, demo data, Arabic RTL, French, mobile layout and offline reload.
+
+- [Successful test run](https://github.com/Waleedela/OfferAgenda/actions/runs/53040279853)
